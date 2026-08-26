@@ -1,0 +1,16 @@
+body{
+    background-color: #f0f0f0;
+    border: 2px solid #e10b0b;
+    max-width: 80%;
+    margin: 5% auto;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.banner{
+    background-color: #4188de;
+}
